@@ -1,0 +1,4 @@
+interface:
+  display_name: "Desktop Pet Agent"
+  short_description: "用 FBX 构想桌宠 Agent 的省 Token 理论框架与实验流程"
+  default_prompt: "使用 $desktop-pet-agent 分析这份 FBX，整理桌宠 Agent 的理论框架、检查项和可行的实验输出。"
